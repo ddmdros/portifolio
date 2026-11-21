@@ -13,7 +13,7 @@ const Portfolio = () => {
     <section className="flex flex-col md:flex-row md:items-center gap-6 md:gap-10 py-6 md:py-10">
 
       <img
-        src={`${PROFILE_CONFIG.githubUrl}.png`}
+        src="/diogo_medeiros_profile.jpg"
         alt={PROFILE_CONFIG.name}
         width={160}
         height={160}
